@@ -355,12 +355,33 @@ a {
   gap: clamp(100px, 25vw, 150px);
 }
 
+/* About Me */
+
+.about-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.about-details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.about-description {
+  width: 60%;
+}
+
 /* Work Experience */
 
 .work-exp,
 .education,
 .projects,
-.extras {
+.extras,
+.about-me {
   display: flex;
   flex-direction: column;
   align-items: center;
