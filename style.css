@@ -565,6 +565,26 @@ a {
   align-items: center;
   gap: 8px;
   width: fit-content;
+  position: relative;
+  padding-bottom: 5px;
+}
+
+.project-see-more::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--purple-text);
+
+  transform: translateX(-50%) scale(0);
+  transform-origin: center;
+  transition: transform 0.5s ease;
+}
+
+.project-see-more:hover::after {
+  transform: translateX(-50%) scaleX(1);
 }
 
 .project-see-more.disabled {
