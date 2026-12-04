@@ -83,12 +83,20 @@ const agecem = new Project(
   "• Public website for AGECEM.\n Uses the resolutions app as a microservice to display the list of resolutions publicly.",
   "",
 );
+const Municipaligo = new Project(
+  "Municipaligo",
+  "Angular, ASPNET Core, Flutter, Docker, PostgreSQL",
+  "",
+  "",
+  "• Municipal issue-reporting platform with three roles: citizens, blue-collar workers and white-collar staff, all served by a shared ASP.NET Core backend.\n• Citizens use the Flutter mobile app to photograph issues they find around the city (potholes, broken lights, etc.) and request a fix.\n• White-collar staff manage everything from the Angular web interface, verifying reports and dispatching blue-collar workers, who receive and complete their assigned jobs through the mobile app.",
+  "",
+);
 
 const portfolio = new Project("Portfolio", "HTML, CSS, JS", "https://github.com/AdanRiasat/Portfolio", "", "• My portfolio site, yep this one right here.", "");
 
 export const projectsByType = {
-  TOP: [eduMeilleur, raspiWeb, cms, bill],
+  TOP: [eduMeilleur, raspiWeb, cms, bill, Municipaligo],
   APPS: [eduMeilleur, gameHub, consoleTodo, fanNoise, cms, resolutions, agecem, bill, portfolio],
   SERVERS: [raspiWeb],
-  ALL: [eduMeilleur, gameHub, consoleTodo, fanNoise, cms, resolutions, agecem, bill, raspiWeb, portfolio],
+  ALL: [eduMeilleur, gameHub, consoleTodo, fanNoise, cms, resolutions, agecem, bill, raspiWeb, Municipaligo, portfolio],
 };
